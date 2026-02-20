@@ -1,0 +1,29 @@
+# FILE: requirements.txt
+#
+# Dependencias del proyecto — Recomendador de Restaurantes Valencia MVP
+#
+# Instalar con:
+#   pip install -r requirements.txt
+# ─────────────────────────────────────────────────────────────────────────────
+
+# ─────────────────────────────────────────────────────────
+# Framework web
+# ─────────────────────────────────────────────────────────
+fastapi>=0.111.0,<1.0.0
+uvicorn[standard]>=0.29.0,<1.0.0       # servidor ASGI para desarrollo y demo
+
+# ─────────────────────────────────────────────────────────
+# Validación y configuración
+# ─────────────────────────────────────────────────────────
+pydantic>=2.7.0,<3.0.0
+pydantic-settings>=2.3.0,<3.0.0        # carga de .env con BaseSettings
+
+# ─────────────────────────────────────────────────────────
+# Cliente HTTP asíncrono
+# ─────────────────────────────────────────────────────────
+httpx>=0.27.0,<1.0.0                   # llamadas a Google Places y OpenAI
+
+# ─────────────────────────────────────────────────────────
+# Utilidades
+# ─────────────────────────────────────────────────────────
+python-dotenv>=1.0.0,<2.0.0            # carga explícita de .env si es necesario
